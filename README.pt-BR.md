@@ -15,14 +15,17 @@ Três agentes de IA tratam pedidos de reembolso de uma loja fictícia. Os agente
 ## O que eu faço
 
 - **Agentes de IA no dia a dia:** projetei e mantenho nove agentes, organizados em times. Cada um tem papel, limites, memória e fontes próprias. Ação irreversível espera a minha aprovação.
-- **Meus produtos com IA:** começou no DX Gists, um acervo técnico com busca semântica e assistente de IA. Evoluiu no Wisp, uma wiki pessoal com embeddings e RAG, e foi mais longe no CompactFlow, que gera relatórios com IA. O código é privado.
+- **Meus produtos com IA**, com código privado:
+  - **DX Gists** (JavaScript, React, Node.js): onde comecei. Um acervo de código com um assistente que usa o item aberto como contexto para explicar, revisar e documentar.
+  - **Wisp** (TypeScript, React, PostgreSQL com pgvector): uma wiki pessoal com RAG. Busca híbrida, por texto e por embeddings, e respostas com as fontes citadas.
+  - **CompactFlow** (JavaScript, React, Node.js): o passo seguinte. Transforma reuniões e documentos em relatórios com IA.
 - **Backend em fintech:** sou backend sênior na Dexian, alocado na Roadcard, em ambiente regulado pelo Banco Central. Atuo em pagamentos, cartões, contas digitais, conciliação e modernização de legado.
 
 ## Tecnologias que uso hoje
 
 | Área | Ferramentas |
 |---|---|
-| IA | Claude Code, agentes de IA, MCP, LLMs, RAG (nos meus produtos), evals, Spec-Driven Development |
+| IA | Claude Code, agentes de IA, MCP, LLMs, RAG (no Wisp), evals, Spec-Driven Development |
 | Backend | Ruby on Rails, RSpec, TypeScript, Node.js, Next.js |
 | Dados e nuvem | AWS, PostgreSQL, MongoDB, Redis, Docker |
 | Em estudo | Python |

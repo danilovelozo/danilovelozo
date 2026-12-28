@@ -15,14 +15,17 @@ Three AI agents handle refund requests for a fictional store. The agents judge, 
 ## What I do
 
 - **AI agents in daily work:** I designed and maintain nine agents, organized in teams. Each has its own role, limits, memory, and sources. Irreversible actions wait for my approval.
-- **My own AI products:** it started with DX Gists, a technical library with semantic search and an AI assistant. It evolved in Wisp, a personal wiki with embeddings and RAG, and went further in CompactFlow, which generates reports with AI. The code is private.
+- **My own AI products**, with private code:
+  - **DX Gists** (JavaScript, React, Node.js): where I started. A code library with an assistant that uses the open item as context to explain, review, and document it.
+  - **Wisp** (TypeScript, React, PostgreSQL with pgvector): a personal wiki with RAG. Hybrid text and embedding search, and answers with cited sources.
+  - **CompactFlow** (JavaScript, React, Node.js): the next step. It turns meetings and documents into AI reports.
 - **Fintech backend:** I am a senior backend engineer at Dexian, working with Roadcard, in an environment regulated by Brazil's Central Bank. I work on payments, cards, digital accounts, reconciliation, and legacy modernization.
 
 ## Tech stacks currently using
 
 | Area | Tools |
 |---|---|
-| AI | Claude Code, AI agents, MCP, LLMs, RAG (in my own products), evals, Spec-Driven Development |
+| AI | Claude Code, AI agents, MCP, LLMs, RAG (in Wisp), evals, Spec-Driven Development |
 | Backend | Ruby on Rails, RSpec, TypeScript, Node.js, Next.js |
 | Data and cloud | AWS, PostgreSQL, MongoDB, Redis, Docker |
 | Learning | Python |
