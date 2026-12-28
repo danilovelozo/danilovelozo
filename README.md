@@ -1,40 +1,28 @@
-## Hello World! <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"></h2>
+# Danilo Velozo
 
-### I am Danilo Velozo
+**AI Engineer | Senior Backend Engineer**
 
-![focus](https://img.shields.io/badge/focus-backend-brightgreen)
+I build AI agents and LLM products, guided by specs and with the discipline of payment systems. I have 14 years in tech, 12 of them in software development.
 
-### About
+Programming languages are no longer the barrier. What makes good software with AI is engineering: fundamentals, architecture, testing, and knowing the business.
 
-- :books: Books  | :headphones: Music | :camping: Camping | :laughing: Memes
-- :briefcase: Currently working at [Roadcard](https://roadcard.com.br/)
-- :purple_heart: Kind people are my kinda people
-- :apple: Beginner's mindset (**open to learning**)
-- 🤓 I'm currently on a journey into the low-code world, working with [Mendix](https://www.mendix.com/).
----
-**📖 Mendix Rapid Developer Certification:** <br>
+[LinkedIn](https://www.linkedin.com/in/danilovelozo) · [Portfolio](https://danilo.dxsolutions.com.br/en/) · [Email](mailto:contato@danilovelozo.dev) · [Leia em português](README.pt-BR.md)
 
-![Rapid-min(1)](https://github.com/user-attachments/assets/3e569d37-b8b7-4036-80d2-fa188e42d2d0)
+## Start here: [refund-desk-agents](https://github.com/danilovelozo/refund-desk-agents)
 
-**Description**: https://academy.mendix.com/link/certifications/23/rapid
+Three AI agents handle refund requests for a fictional store. The agents judge, code calculates and guards the money, and a person approves every outcome. It includes the spec, the decision records, and an eval suite with 27 cases. Results with a live model are not measured yet.
 
----
+## What I do
 
-**✨ Tech stacks currently using:** <br>
-<br>
-<code><a href="https://www.ruby-lang.org/" target="_blank"><img height="25" src="https://www.vectorlogo.zone/logos/ruby-lang/ruby-lang-icon.svg"></a></code>
-<code><a href="https://www.javascript.com/" target="_blank"><img height="25" src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg"></a></code>
-<code><a href="https://www.postgresql.org/" target="_blank"><img height="25" src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg"></a></code>
-<code><a href="https://aws.amazon.com" target="_blank"><img height="25" src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg"></a></code>
-<code><a href="https://dashboard.heroku.com/" target="_blank"><img height="25" src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg"></a></code>
-<code><a href="https://code.visualstudio.com/" target="_blank"><img height="25" src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg"></a></code>
+- **AI agents in daily work:** I designed and maintain nine agents, organized in teams. Each has its own role, limits, memory, and sources. Irreversible actions wait for my approval.
+- **My own AI products:** it started with DX Gists, a technical library with semantic search and an AI assistant. It evolved in Wisp, a personal wiki with embeddings and RAG, and went further in CompactFlow, which generates reports with AI. The code is private.
+- **Fintech backend:** I am a senior backend engineer at Dexian, working with Roadcard, in an environment regulated by Brazil's Central Bank. I work on payments, cards, digital accounts, reconciliation, and legacy modernization.
 
+## Tech stacks currently using
 
----
-
-
-**💬 Contact:** <br>
-<br>
-[![linkedin](https://user-images.githubusercontent.com/25087769/87172072-530a5080-c2dc-11ea-8e2c-8ee4dbf3394b.png)](https://www.linkedin.com/in/danilovelozo) &nbsp;&nbsp;
-[![email](https://user-images.githubusercontent.com/25087769/87174308-a4680f00-c2df-11ea-90b0-5fa1fa76d2f1.png)](mailto:contato@danilovelozo.dev)
- 
+| Area | Tools |
+|---|---|
+| AI | Claude Code, AI agents, MCP, LLMs, RAG (in my own products), evals, Spec-Driven Development |
+| Backend | Ruby on Rails, RSpec, TypeScript, Node.js, Next.js |
+| Data and cloud | AWS, PostgreSQL, MongoDB, Redis, Docker |
+| Learning | Python |
